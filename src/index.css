@@ -1,0 +1,9 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Optional fonts */
+@layer base {
+  html { scroll-behavior: smooth; }
+  body { @apply antialiased; }
+}
